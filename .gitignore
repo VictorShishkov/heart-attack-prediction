@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+heart_train.csv
+heart_test.csv
+test_data.csv
